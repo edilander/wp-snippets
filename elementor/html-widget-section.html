@@ -1,0 +1,42 @@
+<!--
+  A self-contained section for the Elementor HTML widget.
+
+  Use when: you want full control of a section without adding a widget plugin.
+  Usage: paste it into one HTML widget inside one container. Change the "xs-"
+  prefix on each site or section, so its styles never touch the theme's.
+-->
+<section class="xs-hero">
+  <style>
+    .xs-hero {
+      --xs-bg: #101a3a;
+      --xs-ink: #f2f4f3;
+      --xs-accent: #f08a4b;
+      box-sizing: border-box;
+      padding: clamp(48px, 9vw, 120px) clamp(20px, 6vw, 96px);
+      background: var(--xs-bg);
+      color: var(--xs-ink);
+    }
+    .xs-hero .xs-title {
+      margin: 0 0 16px;
+      max-width: 16ch;
+      color: inherit;
+      font-size: clamp(34px, 6vw, 76px);
+      line-height: 1.05;
+      text-wrap: balance;
+    }
+    .xs-hero .xs-text { margin: 0 0 32px; max-width: 52ch; font-size: 18px; line-height: 1.6; }
+    .xs-hero .xs-button {
+      display: inline-block;
+      padding: 14px 24px;
+      border-radius: 3px;
+      background: var(--xs-accent);
+      color: var(--xs-bg);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .xs-hero .xs-button:focus-visible { outline: 3px solid var(--xs-ink); outline-offset: 3px; }
+  </style>
+  <h2 class="xs-title">Say what the visitor gets</h2>
+  <p class="xs-text">Use one or two sentences for the detail that helps someone decide.</p>
+  <a class="xs-button" href="/contact/">Ask for a quote</a>
+</section>
